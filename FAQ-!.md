@@ -48,7 +48,7 @@
 
 - How to choose aspects?
   - Character creation
-    - A little quiz with 3 or 4 answers possible ```What kind of ppl are you?``` ```In this situation, what would you do?``` answers define at least 1 aspect + HC + trouble
+    - A little quiz with 3 or 4 answers possible ```What kind of ppl are you?``` ```In this situation, what would you do?``` answers define at least 1 aspect + HC + trouble (maybe 3 or 4 questions per type)
     - player choose high concept in a list, then the trouble (this list depends on the chosen HC), and finally chooses an aspect in a more or less long list.
   - During the game
     - After a quest, a question with multiple answers may pop? *not convinced though*
