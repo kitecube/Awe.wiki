@@ -11,9 +11,6 @@
 - Do we want a game you can't really finish, where there's always something to do, or one with a scenario (but you can still choose your way) and when the main quest is done it's end game?
   - I also thought you can stay even if you finished the main quest. To do side quests or build stuff, for example
 
-- How to create a character for a game/scenario and use it again for another adventure in the same compaign?
-  - *One day an answer*
-
 # Zones and areas
 
 - A game has 1 to many zones. A zone has 1 to many areas.
@@ -60,6 +57,9 @@
     - Fate uses a system of points and refresh. You get points along the way and can be spent to change and aspect for another
       - with a time condition, like Fate milestones? ex: character is not in a quest, while getting to next area, after a big quest/dungeon, ...
       - at any moment? only a few points so not abusive
+
+- How to create a character for a game/scenario and use it again for another adventure in the same compaign?
+  - *One day an answer*
 
 # Quests
 
