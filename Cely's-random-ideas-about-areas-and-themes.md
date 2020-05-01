@@ -1,8 +1,6 @@
 **Note:** *italic* text may appear, i'll develop (and translate if needed) when i have time to ;-)
 ***
 
-# Cely's random ideas about areas and themes
-
 # A forest
 
 Because a world without a forest doesn't breathe.
