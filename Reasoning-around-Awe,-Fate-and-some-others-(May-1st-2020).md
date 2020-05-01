@@ -29,8 +29,16 @@ I first read about ```milestones```(p. 42). Very interesting chapter.
     - rename you character's high concept (optional)
 
 So, we thought about having aspects and be able to change them. How and when ?
+- To change aspects may be of interest later. Character evolves over time/game.
+- Removing an aspect to add another can have several meanings:
+  - the character evolves: a teen becomes a young man or woman. Change of state of the char with time, he/she grows and gains in experience (in life i mean, no xp point here). i don't mean it to be automatic, but a choice of the player. Player choose if the char evolves, and when. (after a bigger quest, for example, game will ask the player if he wants an aspect to evolve: yes/no)
+  - player choose to remove an aspect (because it's not used or as meaningful as expected) to add another aspect with more meaning for the story/character.
+
+
 - With a system of points and refresh, like Fate uses
   - our thought was you gain a point/change in the end of an area or main quest
+
+
 ***A DEVELOPPER ULTERIEUREMENT***
 
 
