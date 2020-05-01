@@ -49,6 +49,18 @@
   - Gender ?
     - Cely: We didn't talked about this yet. It can be of no importance though it can give some sense with aspects and skills
 
+- How to choose aspects?
+  - Character creation
+    - A little quiz with 3 or 4 answers possible ```What kind of ppl are you?``` ```In this situation, what would you do?``` answers define at least 1 aspect + HC + trouble
+    - player choose high concept in a list, then the trouble (this list depends on the chosen HC), and finally chooses an aspect in a more or less long list.
+  - During the game
+    - After a quest, a question with multiple answers may pop? *not convinced though*
+    - again, the list, contents depends on different aspects (lol language) of the game/character. player may choose among aspects that fit the character since the start of scenario or campaign: quest done or not, NPC char talked to, any previous choice ```if?```
+  - A cost ?
+    - Fate uses a system of points and refresh. You get points along the way and can be spent to change and aspect for another
+      - with a time condition, like Fate milestones? ex: character is not in a quest, while getting to next area, after a big quest/dungeon, ...
+      - at any moment? only a few points so not abusive
+
 # Quests
 
 - What kind of quests do we'll find ?
