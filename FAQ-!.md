@@ -58,7 +58,7 @@
       - with a time condition, like Fate milestones? ex: character is not in a quest, while getting to next area, after a big quest/dungeon, ...
       - at any moment? only a few points so not abusive
 
-- How to create a character for a game/scenario and use it again for another adventure in the same compaign?
+- How to create a character for a game/scenario and use it again for another adventure in the same campaign?
   - *One day an answer*
 
 # Quests
