@@ -59,14 +59,16 @@ So, we thought about having aspects and be able to change them. How and when ?
 
 # Literal translation of a reasoning: About *Fate* and RPG, how to get inspired and adapt to a RPG
 
-We don't know exactly how to manage aspects, stunts, stress and consequences. Here is my flow
+- We don't know exactly how to manage aspects, stunts, stress and consequences. Here is my flow
+  - *Fate:* Dice result = dice roll + approach bonus + bonus from stunt + bonus from invoked aspect
+  - Yes. But. In a written game, we don't have the same freedom of action as in a pen and paper game. We don't speak to each other to get things done. Here, we first interact with an API. We can harly invoke an aspect or a stunt in a precise situation during the game. There will always be an itch, an offset between what happens IG and the answer given by the player or the game. And, of course, we don't want this to happen.
+  - Idea: upstream, at the creation of the character: player chooses high concept and aspects thanks to questions with multiple answers. Player has a list to choose in, so aspects are only ones which are useful for the scenario/game. **Note:** character can have 1 aspect + 1 high concept + 1 trouble at start, new ones (if chosen by player) are added in the char's aspects and Co while playing.
+  - Idea: a system of points and associated aspects, like reputation. *Example:* if character choose to lower a reward 3 times in a row, he may gain the aspect "defender of the widow and the orphan". But it means a lot of stuff behind. A meter for each aspect... meh
+  - Aspects can be used in dialogues and quests (NPC or items (pillar, for ex.)) to influence the way to finish the quest. Here again, aspect must match the scenario to be effective and avoid the offset. Here i was thinking about *[Divinity Original Sin 2](https://divinityoriginalsin2.wiki.fextralife.com/Tags)* which has this kind of system: a char has a few tags and later in the game you may have 1 or more answer(s) added to a dialogue (because you may be a soldier, or a dwarf, or whatever).
+  - Speaking of *Divinity Original Sin 2*, i also found [this](https://divinityoriginalsin2.wiki.fextralife.com/Traits), about traits. It's almost like i was saying above: you have a meter for each trait, and the result gives you a stat. You may be **bold** or **cautious**: if **bold** then +1 initiative, if **cautious** then +1 sneaking. The meter updates with you choice along the game.
 
-- *Fate:* Dice result = dice roll + approach bonus + bonus from stunt + bonus from invoked aspect
-- Yes. But. In a written game, we don't have the same freedom of action as in a pen and paper game. We don't speak to each other to get things done. Here, we first interact with an API. We can harly invoke an aspect or a stunt in a precise situation during the game. There will always be an itch, an offset between what happens IG and the answer given by the player or the game. And, of course, we don't want this to happen.
 
-
-
-***A DEVELOPPER ULTERIEUREMENT***
+***TO BE DEVELOPED FURTHER***
 
 
 
