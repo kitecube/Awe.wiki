@@ -7,8 +7,8 @@
 
 # Vocabulary
 
-Campaign: series of games played with same character
-Scenario: one short story arc (can be 2-3 game sessions of 3-4h in fate)
+- Campaign: series of games played with same character
+- Scenario: one short story arc (can be 2-3 game sessions of 3-4h in fate)
 
 # Milestones
 
@@ -66,6 +66,7 @@ So, we thought about having aspects and be able to change them. How and when ?
   - Idea: a system of points and associated aspects, like reputation. *Example:* if character choose to lower a reward 3 times in a row, he may gain the aspect "defender of the widow and the orphan". But it means a lot of stuff behind. A meter for each aspect... meh
   - Aspects can be used in dialogues and quests (NPC or items (pillar, for ex.)) to influence the way to finish the quest. Here again, aspect must match the scenario to be effective and avoid the offset. Here i was thinking about *[Divinity Original Sin 2](https://divinityoriginalsin2.wiki.fextralife.com/Tags)* which has this kind of system: a char has a few tags and later in the game you may have 1 or more answer(s) added to a dialogue (because you may be a soldier, or a dwarf, or whatever).
   - Speaking of *Divinity Original Sin 2*, i also found [this](https://divinityoriginalsin2.wiki.fextralife.com/Traits), about traits. It's almost like i was saying above: you have a meter for each trait, and the result gives you a stat. You may be **bold** or **cautious**: if **bold** then +1 initiative, if **cautious** then +1 sneaking. The meter updates with you choice along the game.
+  - Give NPC aspects should be a great option. No. A base. You may have to roll "against" a NPC, so it must have aspects and approaches. Same, for dialogues. You're a dwarf talking to another dwarf: it may opens to a conversation a human couldn't have with the NPC. Human wouldn't be stuck though, but the dwarf may gain a hint on the quest, for ex.
 
 
 ***TO BE DEVELOPED FURTHER***
