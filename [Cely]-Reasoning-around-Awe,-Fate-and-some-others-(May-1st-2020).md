@@ -35,8 +35,35 @@ So, we thought about having aspects and be able to change them. How and when ?
   - player choose to remove an aspect (because it's not used or as meaningful as expected) to add another aspect with more meaning for the story/character.
 
 
+# Aspects and Refresh
+
 - With a system of points and refresh, like Fate uses
-  - our thought was you gain a point/change in the end of an area or main quest
+  - our thought was you gain a point/change in the end of an area or main quest *see below for more details*
+
+- How to choose aspects? *Also in FAQ!*
+  - Character creation
+    - A little quiz with 3 or 4 answers possible ```What kind of ppl are you?``` ```In this situation, what would you do?``` answers define at least 1 aspect + HC + trouble (maybe 3 or 4 questions per type)
+    - player choose high concept in a list, then the trouble (this list depends on the chosen HC), and finally chooses an aspect in a more or less long list.
+  - During the game
+    - After a quest, a question with multiple answers may pop? *not convinced though*
+    - again, the list, contents depends on different aspects (lol language) of the game/character. player may choose among aspects that fit the character since the start of scenario or campaign: quest done or not, NPC char talked to, any previous choice ```if?```
+  - A cost ?
+    - Fate uses a system of points and refresh. You get points along the way and can be spent to change and aspect for another
+      - with a time condition, like Fate milestones? ex: character is not in a quest, while getting to next area, after a big quest/dungeon, ...
+      - at any moment? only a few points so not abusive
+
+# Character
+
+- How to create a character for a game/scenario and use it again for another adventure in the same campaign? *Also in FAQ!*
+  - *One day an answer*
+
+# Literal translation of a reasoning: About *Fate* and RPG, how to get inspired and adapt to a RPG
+
+We don't know exactly how to manage aspects, stunts, stress and consequences. Here is my flow
+
+- *Fate:* Dice result = dice roll + approach bonus + bonus from stunt + bonus from invoked aspect
+- Yes. But. In a written game, we don't have the same freedom of action as in a pen and paper game. We don't speak to each other to get things done. Here, we first interact with an API. We can harly invoke an aspect or a stunt in a precise situation during the game. There will always be an itch, an offset between what happens IG and the answer given by the player or the game. And, of course, we don't want this to happen.
+
 
 
 ***A DEVELOPPER ULTERIEUREMENT***
