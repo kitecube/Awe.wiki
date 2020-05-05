@@ -68,6 +68,13 @@ So, we thought about having aspects and be able to change them. How and when ?
   - Speaking of *Divinity Original Sin 2*, i also found [this](https://divinityoriginalsin2.wiki.fextralife.com/Traits), about traits. It's almost like i was saying above: you have a meter for each trait, and the result gives you a stat. You may be **bold** or **cautious**: if **bold** then +1 initiative, if **cautious** then +1 sneaking. The meter updates with you choice along the game.
   - Give NPC aspects should be a great option. No. A base. You may have to roll "against" a NPC, so it must have aspects and approaches. Same, for dialogues. You're a dwarf talking to another dwarf: it may opens to a conversation a human couldn't have with the NPC. Human wouldn't be stuck though, but the dwarf may gain a hint on the quest, for ex.
 
+# Balance between solo and team, thinking thinking...
+
+- a scenario have a series of solo quests, maybe repeatable, which are played in DM. Players do their quests each in their own way, according to each character's aspects. Several players can be doing the same quest at the same time with no interference.
+- Reward ? Always that question.
+  - They may, at least, gain some reputation they can use to do more complex quests, or quests that requires the NPC to trust you more.
+  - Also, players can make common pot of their reputation for bigger quests they do together. In that case, we can consider the NPC trust enough people of the team. Even if there's one below the others, NPC trust enough maybe 1 or 2 to manage the quest to be done. Balance
+- When solo quests are played in DM, GNE ! Got to tidy up the mess in kitchen. Thank you not Covid-19...
 
 ***TO BE DEVELOPED FURTHER***
 
