@@ -74,10 +74,31 @@ So, we thought about having aspects and be able to change them. How and when ?
 - Reward ? Always that question.
   - They may, at least, gain some reputation they can use to do more complex quests, or quests that requires the NPC to trust you more.
   - Also, players can make common pot of their reputation for bigger quests they do together. In that case, we can consider the NPC trust enough people of the team. Even if there's one below the others, NPC trust enough maybe 1 or 2 to manage the quest to be done. Balance
-- When solo quests are played in DM, GNE ! Got to tidy up the mess in kitchen. Thank you not Covid-19...
+- To play in a team requires
+  - reminder: no level :-)
+  - area is unlocked by all characters in the team
+  - team is created before to begin the quest (command type ```$team @Alfred @Michel @Alphonsine```)
+  - only one character has to talk to the NPC to begin the quest, other players will follow. The starter didn't do the quest yet, except in the case of a repeatable quest, ofc. Though, invited players may have already done it but can still join and help the quest-starter.
+  - when quest is done, every character in the team see their quest completed and can't start it again (as always, except in the case of a repeatable quest)
+  - an item can be required to start the quest (only the char who starts it had to have it)
+- When solo quests are played in DM, team quests are played in main RPG-channel, experience shared.
+  - To create a multi DM, players have to be all friends (if i'm not wrong though, **@kitecube ?**)
+  - The game creates a new channel when a team is created to avoid interference between multiple teams created. The channel is deleted:
+    - after the quests/dungeon is completed, after 10 min? (rename: #team-@Alfred-complete)
+    - by an admin (good luck with that )
+    - Example of channels:
+      - #main-commands-channel
+      - #team-@playerAlpha (team 1 is doing a quest here)
+      - #team-@playerBeta (team 2 is doing another one here)
+    - anyway, the more i think about this, the less i like it. Too messy if too many players/channels...
+  - *retour case départ...* ***Think more about it later***
 
-***TO BE DEVELOPED FURTHER***
+# What next ?
 
+A lot to do, where to start?
 
-
-*(To be continued...)*
+- to think more about that team/dungeon system. How to play together and enjoy the quest/story with no or few interference?
+- to work on an example of scenario, to think more concretely about the system
+- to think about loot. What? Why? How? Etc?
+- to sleep more to think more
+- tutuyutu
