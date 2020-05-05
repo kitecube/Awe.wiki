@@ -88,8 +88,8 @@ So, we thought about having aspects and be able to change them. How and when ?
     - by an admin (good luck with that )
     - Example of channels:
       - #main-commands-channel
-      - #team-@playerAlpha (team 1 is doing a quest here)
-      - #team-@playerBeta (team 2 is doing another one here)
+      - #team-@playerAlfred (team 1 is doing a quest here)
+      - #team-@playerMarie (team 2 is doing another one here)
     - anyway, the more i think about this, the less i like it. Too messy if too many players/channels...
   - *retour case départ...* ***Think more about it later***
 
