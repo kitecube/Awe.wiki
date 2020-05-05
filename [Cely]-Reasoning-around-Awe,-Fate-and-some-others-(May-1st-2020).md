@@ -98,6 +98,7 @@ So, we thought about having aspects and be able to change them. How and when ?
 A lot to do, where to start?
 
 - to think more about that team/dungeon system. How to play together and enjoy the quest/story with no or few interference?
+- to read the *Fate Accelerated* Quick References
 - to work on an example of scenario, to think more concretely about the system
 - to think about loot. What? Why? How? Etc?
 - to sleep more to think more
