@@ -5,12 +5,13 @@
 
 *Thank you [Github support](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax) for this one.*
 
-# Vocabulary
+# 1st of may
+## Vocabulary
 
 - Campaign: series of games played with same character
 - Scenario: one short story arc (can be 2-3 game sessions of 3-4h in fate)
 
-# Milestones
+## Milestones
 
 I first read about ```milestones```(p. 42). Very interesting chapter.
 
@@ -35,7 +36,7 @@ So, we thought about having aspects and be able to change them. How and when ?
   - player choose to remove an aspect (because it's not used or as meaningful as expected) to add another aspect with more meaning for the story/character.
 
 
-# Aspects and Refresh
+## Aspects and Refresh
 
 - With a system of points and refresh, like Fate uses
   - our thought was you gain a point/change in the end of an area or main quest *see below for more details*
@@ -52,12 +53,12 @@ So, we thought about having aspects and be able to change them. How and when ?
       - with a time condition, like Fate milestones? ex: character is not in a quest, while getting to next area, after a big quest/dungeon, ...
       - at any moment? only a few points so not abusive
 
-# Character
+## Character
 
 - How to create a character for a game/scenario and use it again for another adventure in the same campaign? *Also in FAQ!*
   - *One day an answer*
 
-# Literal translation of a reasoning: About *Fate* and RPG, how to get inspired and adapt to a RPG
+## Literal translation of a reasoning: About *Fate* and RPG, how to get inspired and adapt to a RPG
 
 - We don't know exactly how to manage aspects, stunts, stress and consequences. Here is my flow
   - *Fate:* Dice result = dice roll + approach bonus + bonus from stunt + bonus from invoked aspect
@@ -68,7 +69,7 @@ So, we thought about having aspects and be able to change them. How and when ?
   - Speaking of *Divinity Original Sin 2*, i also found [this](https://divinityoriginalsin2.wiki.fextralife.com/Traits), about traits. It's almost like i was saying above: you have a meter for each trait, and the result gives you a stat. You may be **bold** or **cautious**: if **bold** then +1 initiative, if **cautious** then +1 sneaking. The meter updates with you choice along the game.
   - Give NPC aspects should be a great option. No. A base. You may have to roll "against" a NPC, so it must have aspects and approaches. Same, for dialogues. You're a dwarf talking to another dwarf: it may opens to a conversation a human couldn't have with the NPC. Human wouldn't be stuck though, but the dwarf may gain a hint on the quest, for ex.
 
-# Balance between solo and team, thinking thinking...
+## Balance between solo and team, thinking thinking...
 
 - a scenario have a series of solo quests, maybe repeatable, which are played in DM. Players do their quests each in their own way, according to each character's aspects. Several players can be doing the same quest at the same time with no interference.
 - Reward ? Always that question.
@@ -93,7 +94,7 @@ So, we thought about having aspects and be able to change them. How and when ?
     - anyway, the more i think about this, the less i like it. Too messy if too many players/channels...
   - *retour case départ...* ***Think more about it later***
 
-# What next ?
+## What next ?
 
 A lot to do, where to start?
 
@@ -103,3 +104,13 @@ A lot to do, where to start?
 - to think about loot. What? Why? How? Etc?
 - to sleep more to think more
 - tutuyutu
+
+# Week of 4th-10th of may
+
+## Mostly concrete thinking
+
+This week, i aimed to write the introduction of a scenario. A little something to think easier on the game system and how to manage commands and all. It may helps for what comes next too.
+
+Cat took my place on desk chair and i mean to think more before to share here my thoughts ^^
+
+***To be continued...***
