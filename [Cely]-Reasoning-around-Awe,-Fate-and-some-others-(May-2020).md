@@ -1,4 +1,4 @@
-*I wrote those notes while reading Fate Accelerated, this is a summary*
+*I wrote those notes mainly while reading Fate Accelerated, this is a summary*
 
 *Also, in the words of Abraham Lincoln:*
 > *Pardon my French*
