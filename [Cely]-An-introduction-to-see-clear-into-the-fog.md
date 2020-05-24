@@ -19,11 +19,34 @@ That's with those few first questions that i begun to think about the introducti
 
 > Now i remember ! An asteroid belt, bad luck, crash, failure and the wandering that followed. Until now.
 
-# High concept and trouble
+# High concept and trouble, aspects, approaches... Who is the character ?
 
 ### How do the player choose his high concept and trouble?
 
-My favorite one: a little quiz. 
-The player answers a series of questions to determine who his character is. Nothing huge, a few simple questions (3~4 per concept, +1 for gender?). Answers are memories of the crash. Every character lived it from a different point of view and so every combination of answers gives a different result of the quiz.
+**Note:** player doesn't choose an aspect yet, but later while exploring or whatever he choose to do. (triggered event for example). Nor approaches, i'll tell more about this later. Only High concept and trouble for now.
 
-**Note:** player doesn't choose an aspect yet, but later while exploring or whatever he choose to do. (triggered event for example). Nor approaches, i'll say more later. Only High concept and trouble for now.
+**My favorite way to choose them:** a little quiz. 
+The player answers a series of questions to determine who his character is. Nothing huge, a few simple questions (3~4 per concept, +1 for gender?). Answers are memories of the crash. Every character lived it from a different point of view and so every combination of answers gives a different result of the quiz.
+A scenario has a list of characters (with both HC, Tr, etc) and answers associated. The questions are always the same, only the answer given by the player can change, to determine the selected character. 
+
+I didn't think a lot about precise HC/Tr yet, but here are a few examples of high concepts. For a simpler version, they all are members of the ship that crashed. Though i keep in mind the character can be a witness, a native who can live in a village not far from the crash site.
+- the captain of the ship
+- a mech/comp tech 
+- a doctor/chef
+- a clerk
+- a pilot/navigator
+
+**Note:** race of the characters can be a thing, like their gender. It can give different reactions from NPC or even characters themselves (can give an specific action to a race?).
+
+### Now that we know who we are: what are our approaches?
+
+My first thought about approaches was you give the player the opportunity to choose his character's approaches. Now i think it's a mistake. When the player has answered all HC/Tr questions, it gives him the result: 
+> you are Alfred, the captain of the MisShip
+
+But not only his name and HC (and Tr, for the day i'll think about it), it gives also character's approaches.
+
+> You are Alfred, the captain of the MisShip. Your trouble is *blahblah, with a RP style ofc*. You now are flashy +3 / clever +2 / quick +2 / forceful +1 / careful +1 / sneaky 0.
+Do you accept your character ? `Yes/No`
+
+I think approaches are, as well of HC and Tr, the character. In this example, the captain won't have sneaky at 3 or flashy at 0. He could, but it has less sense.
+
