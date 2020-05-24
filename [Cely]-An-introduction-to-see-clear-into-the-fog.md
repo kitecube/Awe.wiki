@@ -50,3 +50,4 @@ Do you accept your character ? `Yes/No`
 
 I think approaches are, as well of HC and Tr, the character. In this example, the captain won't have sneaky at 3 or flashy at 0. He could, but it has less sense.
 
+# To be continued... i still have plenty on this to share :)
