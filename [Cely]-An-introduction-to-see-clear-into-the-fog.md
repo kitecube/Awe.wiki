@@ -7,6 +7,8 @@ My first goal was to be a character.
 
 That's with those few first questions that i begun to think about the introduction. Those were the very beginning. I wanted something simple to begin with.
 
+***Also, everything is written like if it's "decided" (gameplay, system, commands, etc.) but it's not. It's only more simple for me to translate, and also to be into it. Of course, anything can change at any moment.***
+
 # A classic way to begin a story
 
 > I wake up and stretch my body. *Ouch* I feel very stiff. I open my eyes and wince.
@@ -49,5 +51,15 @@ But not only his name and HC (and Tr, for the day i'll think about it), it gives
 Do you accept your character ? `Yes/No`
 
 I think approaches are, as well of HC and Tr, the character. In this example, the captain won't have sneaky at 3 or flashy at 0. He could, but it has less sense.
+
+# And now what ?
+
+Character, let's call him Alfred, remembers now. Who he is, what happened, etc. So now you want to play, to do things.
+
+> Obviously, i was nos alone on the ship. So i want to find my crew, the ship, a way out and to survive.
+
+At this point, the character has to `$explore` to find the crew and the wrecked ship. Events may be triggered, but i'll come back on this details later. For now, i was thinking large: event can be *Alfred found the ship* or *you hear a *grrr* behind you*. Here again, why not with a little quiz system and you choose what you do. (Also, if you're exploring with another player, a vote can be done? only poped in mind right now).
+
+*Ok, dinner time yummy yummy. Notes pour moi-même: traduire le §2 (possibilités de départ) de la page 12.1 du cahier. Bon appétit !*
 
 # To be continued... i still have plenty on this to share :)
