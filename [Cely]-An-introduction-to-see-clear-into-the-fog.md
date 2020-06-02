@@ -80,6 +80,7 @@ Here is be a (quick) list of possible actions for the character. It would grow w
 Here, we already talked about that at the very beginning. We said we liked that part, but also wanted something some "interesting", less repetitive. So, i thought, it can be the first part of the scenario, the first chapter somehow. I don't think this part should be too long for reasons:
 - can be quickly too repetitive. Farm, loot, craft, repeat. And we both agree that's not what we want.
 - can be complicated, with a lot of items/craft/build/etc. And do we want something that "complicated" ? Me: no.
+
 So, for the survival part, i was more thinking about a quick chapter when you explore more than you fight to survive. See? I mean, even when i think about food (it's first because i am Cely, but i know you can understand it too), it's because there's no world where anybody don't have to eat/drink/whatever to live. You have to. It is a matter of biology. Character may find a ration and eat it, the result would be a message like "nice, you feel a little better". No changes on aspects/approaches/others.
 
 *Ok, break time. Notes pour moi-même: traduire le §1 (survivre, les détails sur l'explo) de la page 12.2 du cahier.*
