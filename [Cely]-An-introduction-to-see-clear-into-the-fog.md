@@ -60,6 +60,28 @@ Character, let's call him Alfred, remembers now. Who he is, what happened, etc. 
 
 At this point, the character has to `$explore` to find the crew and the wrecked ship. Events may be triggered, but i'll come back on this details later. For now, i was thinking large: event can be *Alfred found the ship* or *you hear a *grrr* behind you*. Here again, why not with a little quiz system and you choose what you do. (Also, if you're exploring with another player, a vote can be done? only poped in mind right now).
 
-*Ok, dinner time yummy yummy. Notes pour moi-même: traduire le §2 (possibilités de départ) de la page 12.1 du cahier. Bon appétit !*
+Here is be a (quick) list of possible actions for the character. It would grow when 
+- to explore around
+  - to find the other members of the crew
+  - to find the wrecked ship
+  - to go further and explore, may find clues on what is around (traces of human (or any other species))
+- then, when at least a crew member is found
+  - to find the ship, if not yet
+  - to search the ship, may find something useful (not much items though, may find a radio or food?)
+  - to build a camp to survive (and there, loot from the wrecked ship can be used)
+- other ideas to grow the list
+  - you find a hammer, now you can build things in the camp
+  - you find food, now you can eat (whatever the effect it has or not)
+  - you find a knife/gun/whatever, you now can fight back better
+  - the list can be long long long, depending on what you find, you can have access (may be temporarily) to new actions. Also, why not an action you can to only when event is triggered? But it may be too much, may be too complicated for the player? Meh
+
+### To survive
+
+Here, we already talked about that at the very beginning. We said we liked that part, but also wanted something some "interesting", less repetitive. So, i thought, it can be the first part of the scenario, the first chapter somehow. I don't think this part should be too long for reasons:
+- can be quickly too repetitive. Farm, loot, craft, repeat. And we both agree that's not what we want.
+- can be complicated, with a lot of items/craft/build/etc. And do we want something that "complicated" ? Me: no.
+So, for the survival part, i was more thinking about a quick chapter when you explore more than you fight to survive. See? I mean, even when i think about food (it's first because i am Cely, but i know you can understand it too), it's because there's no world where anybody don't have to eat/drink/whatever to live. You have to. It is a matter of biology. Character may find a ration and eat it, the result would be a message like "nice, you feel a little better". No changes on aspects/approaches/others.
+
+*Ok, break time. Notes pour moi-même: traduire le §1 (survivre, les détails sur l'explo) de la page 12.2 du cahier.*
 
 # To be continued... i still have plenty on this to share :)
