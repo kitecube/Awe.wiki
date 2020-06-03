@@ -83,6 +83,25 @@ Here, we already talked about that at the very beginning. We said we liked that 
 
 So, for the survival part, i was more thinking about a quick chapter when you explore more than you fight to survive. See? I mean, even when i think about food (it's first because i am Cely, but i know you can understand it too), it's because there's no world where anybody don't have to eat/drink/whatever to live. You have to. It is a matter of biology. Character may find a ration and eat it, the result would be a message like "nice, you feel a little better". No changes on aspects/approaches/others.
 
-*Ok, break time. Notes pour moi-même: traduire le §1 (survivre, les détails sur l'explo) de la page 12.2 du cahier.*
+### To explore (and more)
+
+`$explore` results in exploring the surroundings. Result can be random, with a % of chance to trigger an event/find a new place/find a crew member or native/etc.
+At this point of the scenario (character just woke up and realized he's in a place he doesn't know) results can be:
+1. to find the wrecked ship
+2. to find a survivor (or not) of the crash
+3. to find something to help to survive (mats/food/whatever can help in someway, i don't speak here of farming anything)
+4. to trigger an event, with native/crew NPC or an item or a wolf or a snake or whatever
+
+**1.**
+The wrecked ship is not far from here. It seems to be empty. Though, by looking closer, you notice a couple of things that can be useful, or somebody ?
+- you find a survivor, can be another player or NPC, hurted or not.
+- you find useful items
+  - something you can build a radio with (or find a radio if no craft at all, may take it to try to fix it if need). The radio is essential to leave the planet and come back home sweet home
+  - food/drink. basic survival items.
+    - not plenty of food though, to create a ambiance under pressure.
+    - ofc, you won't find everything to survive in the ship. You're not back at home yet, you won't open the fridge take a beer and pizza and enjoy your evening.
+- you can try to start the engine. Sure it won't work (for same reason as above, and your car won't start every time you want anyway, you just had a ship crash) but it's a survival reflex. You feel need to leave this unknown and hostile place. (and this is another opportunity for RP blah blah to improve the ambiance of discomfort)
+
+*Ok, break time. Notes pour moi-même: traduire le §1 (survivre, les détails sur l'explo) de la page 13.1 du cahier. Only 2 A4 pages left to translate + the thoughts i have while translating \o/*
 
 # To be continued... i still have plenty on this to share :)
