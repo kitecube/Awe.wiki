@@ -102,6 +102,6 @@ At this point of the scenario (character just woke up and realized he's in a pla
     - ofc, you won't find everything to survive in the ship. You're not back at home yet, you won't open the fridge take a beer and pizza and enjoy your evening.
 - you can try to start the engine. Sure it won't work (for same reason as above, and your car won't start every time you want anyway, you just had a ship crash) but it's a survival reflex. You feel need to leave this unknown and hostile place. (and this is another opportunity for RP blah blah to improve the ambiance of discomfort)
 
-*Ok, break time. Notes pour moi-même: traduire le §1 (survivre, les détails sur l'explo) de la page 13.1 du cahier. Only 2 A4 pages left to translate + the thoughts i have while translating \o/*
+*Ok, break time. Notes pour moi-même: traduire le §1 (notes du 16 mai) de la page 13.1 du cahier. Only 2 A4 pages left to translate + the thoughts i have while translating \o/*
 
 # To be continued... i still have plenty on this to share :)
