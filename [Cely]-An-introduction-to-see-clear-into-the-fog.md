@@ -93,7 +93,7 @@ At this point of the scenario (character just woke up and realized he's in a pla
 4. to trigger an event, with native/crew NPC or an item or a wolf or a snake or whatever
 
 **1.**
-The wrecked ship is not far from here. It seems to be empty. Though, by looking closer, you notice a couple of things that can be useful, or somebody ?
+**The wrecked ship** is not far from here. It seems to be empty. Though, by looking closer, you notice a couple of things that can be useful, or somebody ?
 - you find a survivor, can be another player or NPC, hurted or not.
 - you find useful items
   - something you can build a radio with (or find a radio if no craft at all, may take it to try to fix it if need). The radio is essential to leave the planet and come back home sweet home
