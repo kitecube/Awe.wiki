@@ -52,6 +52,8 @@ Do you accept your character ? `Yes/No`
 
 I think approaches are, as well of HC and Tr, the character. In this example, the captain won't have sneaky at 3 or flashy at 0. He could, but it has less sense.
 
+**Issue:** A team of players start to play. They do the quiz to chose a character. Here is the issue: how to avoid twice the same character to be chosen ?
+
 # And now what ?
 
 Character, let's call him Alfred, remembers now. Who he is, what happened, etc. So now you want to play, to do things.
@@ -70,7 +72,7 @@ Here is be a (quick) list of possible actions for the character. It would grow w
   - to search the ship, may find something useful (not much items though, may find a radio or food?)
   - to build a camp to survive (and there, loot from the wrecked ship can be used)
 - other ideas to grow the list
-  - you find a hammer, now you can build things in the camp
+  - you find a tool, now you can build things in the camp
   - you find food, now you can eat (whatever the effect it has or not)
   - you find a knife/gun/whatever, you now can fight back better
   - the list can be long long long, depending on what you find, you can have access (may be temporarily) to new actions. Also, why not an action you can to only when event is triggered? But it may be too much, may be too complicated for the player? Meh
@@ -81,7 +83,9 @@ Here, we already talked about that at the very beginning. We said we liked that 
 - can be quickly too repetitive. Farm, loot, craft, repeat. And we both agree that's not what we want.
 - can be complicated, with a lot of items/craft/build/etc. And do we want something that "complicated" ? Me: no.
 
-So, for the survival part, i was more thinking about a quick chapter when you explore more than you fight to survive. See? I mean, even when i think about food (it's first because i am Cely, but i know you can understand it too), it's because there's no world where anybody don't have to eat/drink/whatever to live. You have to. It is a matter of biology. Character may find a ration and eat it, the result would be a message like "nice, you feel a little better". No changes on aspects/approaches/others.
+So, for the survival part, i was more thinking about a quick chapter when you explore more than you fight to survive. See? I mean, even when i think about food (it's first because i am Cely, but i know you can understand it too), it's because there's no world where anybody don't have to eat/drink/whatever to live. You have to. It is a matter of biology. Character may find a ration and eat it, the result would be a message like "nice, you feel a little better". No changes on aspects/approaches/others. Though, i was thinking, food may attenuate the effect of a consequence ?
+
+Also, i don't want it to be too easy. But the difficulty could be more in the randomly triggered events. I mean no gauge, and you have to eat/drink/do whatever to keep that gauge high/low. Also, the gauge means it would decrease/increase with the time and i don't want to force to log on every X hours/days. Not the spirit here.
 
 ### To explore (and more)
 
@@ -94,14 +98,26 @@ At this point of the scenario (character just woke up and realized he's in a pla
 
 **1.**
 **The wrecked ship** is not far from here. It seems to be empty. Though, by looking closer, you notice a couple of things that can be useful, or somebody ?
-- you find a survivor, can be another player or NPC, hurted or not.
-- you find useful items
+- you find a survivor, can be another player or NPC, hurted or not. (see also 2.)
+  - Note: if the goal is to leave the planet and get back to their life on the ship, then at least a tech has to be alive (to fix the ship).  Also, it prevent a somersault to justify how the characters will leave.
+- you find useful items (see also 3.)
   - something you can build a radio with (or find a radio if no craft at all, may take it to try to fix it if need). The radio is essential to leave the planet and come back home sweet home
   - food/drink. basic survival items.
     - not plenty of food though, to create a ambiance under pressure.
     - ofc, you won't find everything to survive in the ship. You're not back at home yet, you won't open the fridge take a beer and pizza and enjoy your evening.
-- you can try to start the engine. Sure it won't work (for same reason as above, and your car won't start every time you want anyway, you just had a ship crash) but it's a survival reflex. You feel need to leave this unknown and hostile place. (and this is another opportunity for RP blah blah to improve the ambiance of discomfort)
+- you can try to start the engine. Sure it won't work (for same reason as above, and your car won't start every time you want anyway, you just had a ship crash) but it's a survival reflex. You feel need to leave this unknown and hostile place. (and this is another opportunity for RP blah blah to improve the ambiance of discomfort).
+
+**2.**
+
+
+**3.**
+**To find something to help to survive** doesn't mean it has to complicate the game. I mean that even if we introduce food, the character may skip that part and not be hurt by the lack of food. I think here, the most interesting part is to find a few items every once in a while that can help to fix the ship, or to negotiate/trade with a village that can be nearby (and get some other useful items or **informations**).
+
+**4.**
 
 *Ok, break time. Notes pour moi-même: traduire le §1 (notes du 16 mai) de la page 13.1 du cahier. Only 2 A4 pages left to translate + the thoughts i have while translating \o/*
 
 # To be continued... i still have plenty on this to share :)
+
+Random notes:
+- scenario with episodes ? 1st could be survival + leaving part, then next episode could be whatever elsewhere
