@@ -108,14 +108,15 @@ At this point of the scenario (character just woke up and realized he's in a pla
 - you can try to start the engine. Sure it won't work (for same reason as above, and your car won't start every time you want anyway, you just had a ship crash) but it's a survival reflex. You feel need to leave this unknown and hostile place. (and this is another opportunity for RP blah blah to improve the ambiance of discomfort).
 
 **2.**
-
+???
 
 **3.**
 **To find something to help to survive** doesn't mean it has to complicate the game. I mean that even if we introduce food, the character may skip that part and not be hurt by the lack of food. I think here, the most interesting part is to find a few items every once in a while that can help to fix the ship, or to negotiate/trade with a village that can be nearby (and get some other useful items or **informations**).
 
 **4.**
+???
 
-*Ok, break time. Notes pour moi-même: traduire le §1 (notes du 16 mai) de la page 13.1 du cahier. Only 2 A4 pages left to translate + the thoughts i have while translating \o/*
+*Ok, break time. Notes pour moi-même: traduire le §1 (notes du 16 mai) de la page 13.2 du cahier. Only 1 A4 page left to translate + the thoughts i have while translating \o/*
 
 # To be continued... i still have plenty on this to share :)
 
