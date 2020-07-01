@@ -108,7 +108,12 @@ At this point of the scenario (character just woke up and realized he's in a pla
 - you can try to start the engine. Sure it won't work (for same reason as above, and your car won't start every time you want anyway, you just had a ship crash) but it's a survival reflex. You feel need to leave this unknown and hostile place. (and this is another opportunity for RP blah blah to improve the ambiance of discomfort).
 
 **2.**
-(...)
+This § imply "outside of the ship" - Though a survivor/body can be found at the ship (randomly spawned? i mean the places)
+Also, a survivor can be found later in the scenario (NPC only?). He/She may be picked up by a villager/native and so be in a village nearby to be found.
+- Player's goal is to find every character (which are crew members) to hit the road. (note: Captain's HC is to be captain, **so** to find them and hit the road). And for that, the crew has to fix the ship. They can be found while exploring. Example: one player is exploring south from him, another may be exploring west and they found themselves in the same "case". Or it requires to much luck to reunite the crew? *meh*
+- I think a tech must be found quickly, maybe from the beginning? 
+
+***ICI LA SUITE DE LA TRADUCTION***
 
 **3.**
 **To find something to help to survive** doesn't mean it has to complicate the game. I mean that even if we introduce food, the character may skip that part and not be hurt by the lack of food. I think here, the most interesting part is to find a few items every once in a while that can help to fix the ship, or to negotiate/trade with a village that can be nearby (and get some other useful items or **informations**).
